@@ -11,7 +11,7 @@
   var NEW = 'https://kiri01-dev.github.io/xvector/';
   var p = location.pathname.replace(/^\/xv-sales-decks\/?/, '');
   var map = {'': '', 'index.html': '', 'v2.html': 'introduction/', 'sales': 'introduction/', 'sales/': 'introduction/',
-             'sales/index.html': 'introduction/', 'sales-v1.html': 'archive/introduction-2026-07.html'};
+             'sales/index.html': 'introduction/', 'sales-v1.html': 'introduction/'};
   var t = Object.prototype.hasOwnProperty.call(map, p) ? map[p] : p;
   var h = location.hash.replace(/^#sales$/, '#introduction');
   location.replace(NEW + t + location.search + h);
