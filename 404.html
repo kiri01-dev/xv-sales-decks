@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>xVector Labs – Decks</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://kiri01-dev.github.io/xvector/">
+<link rel="canonical" href="https://kiri01-dev.github.io/xvector/">
+<script>
+(function(){
+  var NEW = 'https://kiri01-dev.github.io/xvector/';
+  var p = location.pathname.replace(/^\/xv-sales-decks\/?/, '');
+  var map = {'': '', 'index.html': '', 'v2.html': 'introduction/', 'sales': 'introduction/', 'sales/': 'introduction/',
+             'sales/index.html': 'introduction/', 'sales-v1.html': 'archive/introduction-2026-07.html'};
+  var t = Object.prototype.hasOwnProperty.call(map, p) ? map[p] : p;
+  var h = location.hash.replace(/^#sales$/, '#introduction');
+  location.replace(NEW + t + location.search + h);
+})();
+</script>
+</head>
+<body>
+<p>These decks have moved to <a href="https://kiri01-dev.github.io/xvector/">kiri01-dev.github.io/xvector</a>.</p>
+</body>
+</html>
